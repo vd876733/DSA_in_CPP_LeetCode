@@ -1,54 +1,27 @@
 class Solution {
 public:
     int longestArithmetic(vector<int>& nums) {
-        int n = nums.size();
-        vector<int> d(n);
-        for (int i = 1; i < n; i++) {
-            d[i] = nums[i] - nums[i - 1];
+        int n = nums.size(), m = n + 1;
+        vector<double> d(m, NAN);  // sentinels
+        for (int j = 1; j < n; j++)
+            d[j] = nums[j] - nums[j - 1];
+
+        vector<int> left(m, 1), right(m, 1);
+        for (int j = 1; j < m; j++)
+            if (d[j] == d[j - 1])
+                left[j] = left[j - 1] + 1;
+        for (int j = m - 2; j >= 0; j--)
+            if (d[j] == d[j + 1])
+                right[j] = right[j + 1] + 1;
+
+        int ans = ranges::max(left) + 1;  // a run and one free difference
+        for (int j = 1; j < m - 2; j++) {
+            double s = d[j] + d[j + 1];  // j replaced: both difs become s / 2
+            int l = 2 * d[j - 1] == s ? left[j - 1] : 0;
+            int r = 2 * d[j + 2] == s ? right[j + 2] : 0;
+            ans = max(ans, l + 2 + r);
         }
-        vector<int> f(n, 2);
-        vector<int> g(n, 2);
-        f[0] = 1;
-        g[n - 1] = 1;
-        // Longest arithmetic subarray ending at i
-        for (int i = 2; i < n; i++) {
-            if (d[i] == d[i - 1]) {
-                f[i] = f[i - 1] + 1;
-            }
-        }
-        // Longest arithmetic subarray starting at i
-        for (int i = n - 3; i >= 0; i--) {
-            if (d[i + 1] == d[i + 2]) {
-                g[i] = g[i + 1] + 1;
-            }
-        }
-        int ans = 3;
-        for (int i = 0; i < n; i++) {
-            ans = max(ans, max(f[i], g[i]));
-            // Extend left
-            if (i > 0) {
-                ans = max(ans, f[i - 1] + 1);
-            }
-            // Extend right
-            if (i < n - 1) {
-                ans = max(ans, g[i + 1] + 1);
-            }
-            // Connect left and right
-            if (i > 0 && i < n - 1) {
-                int diff = nums[i + 1] - nums[i - 1];
-                if (diff % 2 == 0) {
-                    diff /= 2;
-                    int len = 3;
-                    if (i > 1 && diff == d[i - 1]) {
-                        len += f[i - 1] - 1;
-                    }
-                    if (i < n - 2 && diff == d[i + 2]) {
-                        len += g[i + 1] - 1;
-                    }
-                    ans = max(ans, len);
-                }
-            }
-        }
-        return ans;
+
+        return min(ans, n - 1) + 1;
     }
 };
