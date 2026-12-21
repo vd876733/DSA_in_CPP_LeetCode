@@ -1052,6 +1052,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0071-simplify-path](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0071-simplify-path) |
+| [0143-reorder-list](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0143-reorder-list) |
 | [0155-min-stack](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0155-min-stack) |
 | [0394-decode-string](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0402-remove-k-digits) |
@@ -1158,6 +1159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0125-valid-palindrome) |
+| [0143-reorder-list](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -1359,6 +1361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0010-regular-expression-matching) |
+| [0143-reorder-list](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0143-reorder-list) |
 | [0394-decode-string](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0394-decode-string) |
 | [0486-predict-the-winner](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0509-fibonacci-number) |
@@ -1554,6 +1557,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0023-merge-k-sorted-lists) |
+| [0143-reorder-list](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0143-reorder-list) |
 | [0146-lru-cache](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0146-lru-cache) |
 | [0147-insertion-sort-list](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0148-sort-list) |
