@@ -1382,6 +1382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0079-word-search](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0079-word-search) |
 | [0145-binary-tree-postorder-traversal](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0199-binary-tree-right-side-view](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0200-number-of-islands) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0590-n-ary-tree-postorder-traversal) |
@@ -1404,6 +1405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0199-binary-tree-right-side-view](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0200-number-of-islands) |
 | [0301-remove-invalid-parentheses](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0301-remove-invalid-parentheses) |
 | [0743-network-delay-time](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0743-network-delay-time) |
@@ -1462,6 +1464,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0095-unique-binary-search-trees-ii](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0095-unique-binary-search-trees-ii) |
 | [0145-binary-tree-postorder-traversal](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0199-binary-tree-right-side-view](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0199-binary-tree-right-side-view) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0700-search-in-a-binary-search-tree](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0700-search-in-a-binary-search-tree) |
@@ -1476,6 +1479,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0095-unique-binary-search-trees-ii](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0095-unique-binary-search-trees-ii) |
 | [0145-binary-tree-postorder-traversal](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0199-binary-tree-right-side-view](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0199-binary-tree-right-side-view) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/vd876733/DSA_in_CPP_LeetCode/tree/master/0703-kth-largest-element-in-a-stream) |
